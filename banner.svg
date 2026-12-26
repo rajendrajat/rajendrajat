@@ -1,0 +1,20 @@
+<svg width="1000" height="190" viewBox="0 0 1000 190" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#163a5f"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="190" rx="14" fill="url(#bg)"/>
+  <circle cx="910" cy="36" r="110" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="840" cy="165" r="85" fill="#4ade80" opacity="0.07"/>
+  <rect x="44" y="42" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="44" y="92" fill="#ffffff" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">Rajendra Jat</text>
+  <text x="44" y="128" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="18" font-weight="500">Senior Software Engineer  ·  Production Support, Linux &amp; Cloud  ·  SRE Automation</text>
+  <text x="44" y="158" fill="#7dd3fc" font-family="Consolas, monospace" font-size="13.5">AWS  |  Terraform  |  Ansible  |  Docker  |  Prometheus  |  Alertmanager  |  Grafana  |  Python</text>
+</svg>

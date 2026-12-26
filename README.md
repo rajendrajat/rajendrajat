@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:163a5f,50:1e4d7b,100:2563eb&height=175&section=header&text=Rajendra%20Jat&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Production%20Support%2C%20Linux%20%26%20Cloud%20%C2%B7%20SRE%20Automation&descSize=16&descAlignY=62" width="100%" />
+<img src="banner.svg" alt="Rajendra Jat - Senior Software Engineer" width="100%"/>
+
+<br/>
 
 <a href="https://www.linkedin.com/in/rajendrajat/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:rajendrajat022@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -83,13 +85,8 @@ I own complex, customer-impacting production incidents across application, netwo
 
 ---
 
-### GitHub Activity
+### Contribution Streak
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajendrajat&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="54%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajendrajat&theme=tokyonight&hide_border=true&layout=compact" width="42%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajendrajat&theme=tokyo-night&hide_border=true&area=true" width="96%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajendrajat&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" width="58%" />
 </div>
